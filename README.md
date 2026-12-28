@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Amine Kouaidi, étudiant en informatique à Ynov Campus Aix, parcours IA DATA. Je construis des outils de cybersécurité et de data.">
+  <img src="assets/hero.svg" width="100%" alt="Amine Kouaidi, étudiant en informatique à Ynov Campus Aix, parcours IA DATA. Je me forme à l'IA, à la data et au développement.">
 </picture>
 
 <p align="center">
@@ -8,7 +8,7 @@
   <a href="mailto:kouaidiamine85@gmail.com"><img src="assets/b-email.svg" height="48" alt="M'écrire un e-mail"></a>
 </p>
 
-Je suis **Amine Kouaidi**, étudiant en première année du **Bachelor Informatique à Ynov Campus Aix**, parcours **IA DATA**. Les cours la journée, un job étudiant à côté, et mes propres projets le soir : surtout des outils de cybersécurité et de data, en Go, en Python et en JavaScript.
+Je suis **Amine Kouaidi**, étudiant en première année du **Bachelor Informatique à Ynov Campus Aix**, parcours **IA DATA**. Les cours la journée, un job étudiant à côté, et mes propres projets le soir, en Go, en Python et en JavaScript. La cybersécurité, c'est mon hobby à côté.
 
 ## Projets
 
